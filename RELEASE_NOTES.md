@@ -1,0 +1,15 @@
+# Release Notes
+
+## v1.0.0
+**Release Date:** November 30, 2026
+
+### 🎙️ Core Features & Capabilities
+- **Agentic LangGraph Workflow:** State graph-driven interview lifecycle adapting stages dynamically (Warm-up, Technical Deep-Dive, System Design, Behavioral STAR, and Wrap-up).
+- **Interactive 3D Avatar:** Three.js-powered VRM and GLB avatar models featuring procedural breathing, eye contact, blinking, and natural micro-expressions.
+- **Audio-Driven Phonetic Lip-Sync:** Real-time audio viseme tracking synchronized with speech synthesis and full phonetic support for English, CJK, and European languages.
+- **Edge Neural TTS:** Microsoft Edge neural speech synthesis with native Cloudflare Pages Functions serverless proxy and local WebSocket fallback.
+- **CV & Vacancy Grounding:** Built-in PDF resume parser (`pdfjs-dist`) and automatic job description structuring.
+- **Multi-Provider LLM Support:** Seamless integration with Google Gemini, OpenAI, Anthropic, and DeepSeek, with in-app connectivity testing.
+- **Multilingual Support:** UI localization, tailored prompts, and natural female neural voices across 13 languages (EN, RU, ES, IT, DE, FR, EL, TR, HE, KA, ZH, JA).
+- **Instant Assessment & Feedback:** Live feedback panel providing tips on grammar, clarity, vocabulary, and phrasing.
+- **PWA Ready:** Installable Progressive Web App with offline service worker support and mobile-responsive layout.
