@@ -7,6 +7,7 @@
 [![React](https://img.shields.io/badge/React-19.3.1-61DAFB.svg?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-7.0.2-3178C6.svg?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Vite](https://img.shields.io/badge/Vite-8.4.0-646CFF.svg?logo=vite&logoColor=white)](https://vite.dev)
+[![Support the Project](https://img.shields.io/badge/Support%20the%20Project-DonationAlerts-F57507.svg)](https://www.donationalerts.com/r/vladlerkin)
 
 ## ✨ Features
 
@@ -117,3 +118,15 @@ The serverless Edge TTS proxy runs natively via Cloudflare Pages Functions locat
 
 ## Design and Architecture
 For a deep dive into the technical architecture, state management, phonetic lip-sync pipeline, and mobile viewport optimizations, please read the [Design Document](./docs/design.md).
+
+## ❤️ Support the Project
+
+**AI Interview Simulator** is a free, open-source project built and maintained to help developers and job seekers prepare for interviews.
+
+If you find this project useful and would like to support its ongoing development, you can make a donation via DonationAlerts:
+
+[![Support via DonationAlerts](https://img.shields.io/badge/Support%20via%20DonationAlerts-F57507?style=for-the-badge)](https://www.donationalerts.com/r/vladlerkin)
+
+👉 [https://www.donationalerts.com/r/vladlerkin](https://www.donationalerts.com/r/vladlerkin)
+
+Thank you for supporting open-source! 🙏

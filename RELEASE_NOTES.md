@@ -1,5 +1,12 @@
 # Release Notes
 
+## v1.0.1
+**Release Date:** December 14, 2026
+
+### Documentation & Maintenance
+- **Support the Project:** Added DonationAlerts badge and dedicated "Support the Project" section to `README.md`.
+- **Developer Tooling:** Added `README.md` version sync check to the `check-updates` agent skill.
+
 ## v1.0.0
 **Release Date:** November 30, 2026
 
