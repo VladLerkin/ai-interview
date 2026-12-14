@@ -305,6 +305,50 @@ def check_github_actions():
         print(f"{full_action:<35} | {current_ver:<15} | {(latest_tag or 'N/A'):<15} | {status:<15} | {files_str}")
 
 
+def check_readme_versions():
+    if not os.path.exists("README.md") or not os.path.exists("package.json"):
+        return
+
+    with open("README.md", "r", encoding="utf-8") as f:
+        readme = f.read()
+    with open("package.json", "r", encoding="utf-8") as f:
+        pkg = json.load(f)
+
+    deps = {**pkg.get("dependencies", {}), **pkg.get("devDependencies", {})}
+    clean = lambda v: re.sub(r"^[v~^>=<\s]+", "", str(v)) if v else None
+
+    node_ver = clean(pkg.get("engines", {}).get("node"))
+    if not node_ver and os.path.exists(".nvmrc"):
+        with open(".nvmrc", "r", encoding="utf-8") as f:
+            node_ver = clean(f.read().strip())
+
+    checks = [
+        ("Badge: Node.js", r"badge/Node\.js-([\d.]+)-", node_ver),
+        ("Badge: LangGraph", r"badge/LangGraph-([\d.]+)-", clean(deps.get("@langchain/langgraph"))),
+        ("Badge: React", r"badge/React-([\d.]+)-", clean(deps.get("react"))),
+        ("Badge: TypeScript", r"badge/TypeScript-([\d.]+)-", clean(deps.get("typescript"))),
+        ("Badge: Vite", r"badge/Vite-([\d.]+)-", clean(deps.get("vite"))),
+        ("Prerequisites: Node.js", r"-\s*Node\.js\s+([\d.]+)", node_ver),
+    ]
+
+    print("\n" + "=" * 125)
+    print("README.md Version Sync")
+    print("=" * 125)
+    print(f"{'Entry':<32} | {'README':<14} | {'Expected':<15} | {'Status'}")
+    print("-" * 125)
+
+    for label, pattern, expected in checks:
+        if not expected:
+            continue
+        m = re.search(pattern, readme)
+        if not m:
+            print(f"{label:<32} | {'Missing':<14} | {expected:<15} | Outdated")
+        elif m.group(1) != expected:
+            print(f"{label:<32} | {m.group(1):<14} | {expected:<15} | Outdated")
+        else:
+            print(f"{label:<32} | {m.group(1):<14} | {expected:<15} | Up-to-date")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Check and update project dependencies for AI Interview Simulator.")
     parser.add_argument("-u", "--update", action="store_true", help="Automatically write stable updates to package.json")
@@ -319,6 +363,7 @@ def main():
     )
     check_node_version()
     check_github_actions()
+    check_readme_versions()
 
 
 if __name__ == '__main__':
