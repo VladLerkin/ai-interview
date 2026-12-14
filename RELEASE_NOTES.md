@@ -1,5 +1,11 @@
 # Release Notes
 
+## v1.0.2
+**Release Date:** December 14, 2026
+
+### UI & Usability
+- **Support the Project:** Added a localized "Support the Project" button linking to DonationAlerts in the `SetupModal` footer (`src/components/SetupModal.tsx`, `src/lib/i18n.ts`).
+
 ## v1.0.1
 **Release Date:** December 14, 2026
 

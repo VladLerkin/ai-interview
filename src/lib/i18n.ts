@@ -54,6 +54,7 @@ const en = {
   resumeRequired: 'Please upload your resume (PDF) to proceed.',
   apiKeyRequired: 'Please enter your API key.',
   jobDescRequired: 'Please provide a job description.',
+  supportProject: 'Support the Project',
 };
 
 export type TranslationKey = keyof typeof en;
@@ -120,6 +121,7 @@ const translations: Partial<Record<Language, Dictionary>> = {
     resumeRequired: 'Пожалуйста, загрузите резюме (PDF), чтобы продолжить.',
     apiKeyRequired: 'Пожалуйста, укажите ваш API ключ.',
     jobDescRequired: 'Пожалуйста, укажите описание вакансии.',
+    supportProject: 'Поддержать проект',
   },
   'de-DE': {
     setupTitle: 'Interview Einrichtung',

@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { extractTextFromPDF } from '../lib/pdf';
 import { getStoredData, setStoredData } from '../lib/store';
-import { Settings, Upload, Briefcase, Building, Key, UserCheck, ChevronRight, AlertCircle, X, Link2, Loader2, CheckCircle2, Download, Sparkles } from 'lucide-react';
+import { Settings, Upload, Briefcase, Building, Key, UserCheck, ChevronRight, AlertCircle, X, Link2, Loader2, CheckCircle2, Download, Sparkles, Heart } from 'lucide-react';
 import type { InterviewType, InterviewConfig, Language, Provider } from '../types/interview';
 import { LANGUAGES } from '../config/languages';
 import { DEFAULT_PROVIDER, PROVIDERS } from '../config/providers';
@@ -722,6 +722,18 @@ export const SetupModal: React.FC<SetupModalProps> = ({ onStart }) => {
             </button>
           </form>
         )}
+
+        <div className="mt-6 pt-4 border-t border-gray-800/80 flex justify-center">
+          <a
+            href="https://www.donationalerts.com/r/vladlerkin"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-4 py-2 rounded-lg text-sm font-medium text-amber-300/90 hover:text-amber-200 bg-amber-500/10 hover:bg-amber-500/20 border border-amber-500/25 hover:border-amber-400/40 transition-all"
+          >
+            <Heart className="w-4 h-4 text-amber-400" />
+            <span>{t('supportProject')}</span>
+          </a>
+        </div>
       </div>
     </div>
   );
