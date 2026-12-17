@@ -1,5 +1,13 @@
 # Release Notes
 
+## v1.0.3
+**Release Date:** December 17, 2026
+
+### Bug Fixes & Maintenance
+- **Dependency Updates:** Updated runtime and dev dependencies to latest stable releases (`@langchain/langgraph` 1.8.1, `@langchain/openai` 1.9.0, `@langchain/anthropic` 1.6.10, `@langchain/core` 1.5.6, `@langchain/google-genai` 2.3.11, `@pixiv/three-vrm` 3.6.1, `lucide-react` 1.94.0, `vite` 8.4.4, `oxlint` 1.98.0, `@types/node` 26.6.12, `@types/react` 19.3.4).
+- **Security Fixes:** Resolved 7 transitive security advisories (1 critical, 2 high, 3 moderate, 1 low) via `npm audit fix`.
+- **Documentation:** Synced `README.md` LangGraph and Vite version badges with updated dependencies.
+
 ## v1.0.2
 **Release Date:** December 14, 2026
 
